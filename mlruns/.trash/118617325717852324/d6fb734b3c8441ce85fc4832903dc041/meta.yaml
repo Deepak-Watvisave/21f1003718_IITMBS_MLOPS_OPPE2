@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/118617325717852324/d6fb734b3c8441ce85fc4832903dc041/artifacts
+deleted_time: 1753020566511
+end_time: 1751739680672
+entry_point_name: ''
+experiment_id: '118617325717852324'
+lifecycle_stage: deleted
+run_id: d6fb734b3c8441ce85fc4832903dc041
+run_name: silent-jay-28
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1751739676690
+status: 3
+tags: []
+user_id: jupyter

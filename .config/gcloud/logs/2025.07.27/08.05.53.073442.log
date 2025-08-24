@@ -1,0 +1,89 @@
+2025-07-27 08:05:53,208 DEBUG    root            Loaded Command Group: ['gcloud', 'artifacts']
+2025-07-27 08:05:53,256 DEBUG    root            Loaded Command Group: ['gcloud', 'artifacts', 'repositories']
+2025-07-27 08:05:55,230 DEBUG    root            Loaded Command Group: ['gcloud', 'artifacts', 'repositories', 'list']
+2025-07-27 08:05:55,361 DEBUG    root            Running [gcloud.artifacts.repositories.list] with arguments: [--location: "cetntral1"]
+2025-07-27 08:05:55,363 INFO     ___FILE_ONLY___ Listing items under project alert-being-461606-i5, location cetntral1.
+
+
+2025-07-27 08:05:55,415 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): artifactregistry.googleapis.com:443
+2025-07-27 08:05:55,466 DEBUG    urllib3.connectionpool https://artifactregistry.googleapis.com:443 "GET /v1/projects/alert-being-461606-i5/locations/cetntral1/repositories?alt=json HTTP/11" 400 None
+2025-07-27 08:05:55,467 DEBUG    root            (gcloud.artifacts.repositories.list) {
+  "error": {
+    "code": 400,
+    "message": "Invalid project name: \"projects/alert-being-461606-i5/locations/cetntral1\"",
+    "status": "INVALID_ARGUMENT"
+  }
+}
+Traceback (most recent call last):
+  File "/usr/bin/../lib/google-cloud-sdk/lib/googlecloudsdk/command_lib/artifacts/util.py", line 669, in ListRepos
+    results = pool.Map(
+              ^^^^^^^^^
+  File "/usr/bin/../lib/google-cloud-sdk/lib/googlecloudsdk/core/util/parallel.py", line 100, in Map
+    return self.MapAsync(func, iterable).Get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/bin/../lib/google-cloud-sdk/lib/googlecloudsdk/core/util/parallel.py", line 143, in Get
+    return self.GetResult().GetOrRaise()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/bin/../lib/google-cloud-sdk/lib/googlecloudsdk/core/util/parallel.py", line 184, in GetOrRaise
+    raise self.error  # pylint: disable=raising-bad-type
+    ^^^^^^^^^^^^^^^^
+googlecloudsdk.core.util.parallel.MultiError: One or more errors occurred:
+HttpBadRequestError: HttpError accessing <https://artifactregistry.googleapis.com/v1/projects/alert-being-461606-i5/locations/cetntral1/repositories?alt=json>: response: <{'vary': 'Origin, X-Origin, Referer', 'content-type': 'application/json; charset=UTF-8', 'content-encoding': 'gzip', 'date': 'Sun, 27 Jul 2025 08:05:55 GMT', 'server': 'ESF', 'x-xss-protection': '0', 'x-frame-options': 'SAMEORIGIN', 'x-content-type-options': 'nosniff', 'transfer-encoding': 'chunked', 'status': 400}>, content <{
+  "error": {
+    "code": 400,
+    "message": "Invalid project name: \"projects/alert-being-461606-i5/locations/cetntral1\"",
+    "status": "INVALID_ARGUMENT"
+  }
+}
+>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/bin/../lib/google-cloud-sdk/lib/googlecloudsdk/command_lib/artifacts/util.py", line 734, in RetryOnInvalidArguments
+    results = func(**kwargs)
+              ^^^^^^^^^^^^^^
+  File "/usr/bin/../lib/google-cloud-sdk/lib/googlecloudsdk/command_lib/artifacts/util.py", line 687, in ListRepos
+    raise ar_exceptions.ArtifactRegistryError(msg)
+googlecloudsdk.api_lib.artifacts.exceptions.ArtifactRegistryError: {
+  "error": {
+    "code": 400,
+    "message": "Invalid project name: \"projects/alert-being-461606-i5/locations/cetntral1\"",
+    "status": "INVALID_ARGUMENT"
+  }
+}
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/bin/../lib/google-cloud-sdk/lib/googlecloudsdk/calliope/cli.py", line 981, in Execute
+    resources = calliope_command.Run(cli=self, args=args)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/bin/../lib/google-cloud-sdk/lib/googlecloudsdk/calliope/backend.py", line 934, in Run
+    resources = command_instance.Run(args)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/bin/../lib/google-cloud-sdk/lib/surface/artifacts/repositories/list.py", line 118, in Run
+    return util.ListRepositories(args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/bin/../lib/google-cloud-sdk/lib/googlecloudsdk/command_lib/artifacts/util.py", line 698, in ListRepositories
+    server_args_skipped, result = RetryOnInvalidArguments(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/bin/../lib/google-cloud-sdk/lib/googlecloudsdk/command_lib/artifacts/util.py", line 750, in RetryOnInvalidArguments
+    raise ar_exceptions.ArtifactRegistryError(e)
+googlecloudsdk.api_lib.artifacts.exceptions.ArtifactRegistryError: {
+  "error": {
+    "code": 400,
+    "message": "Invalid project name: \"projects/alert-being-461606-i5/locations/cetntral1\"",
+    "status": "INVALID_ARGUMENT"
+  }
+}
+
+2025-07-27 08:05:55,580 ERROR    root            (gcloud.artifacts.repositories.list) {
+  "error": {
+    "code": 400,
+    "message": "Invalid project name: \"projects/alert-being-461606-i5/locations/cetntral1\"",
+    "status": "INVALID_ARGUMENT"
+  }
+}
+

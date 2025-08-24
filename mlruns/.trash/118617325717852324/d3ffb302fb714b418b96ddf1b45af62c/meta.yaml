@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/118617325717852324/d3ffb302fb714b418b96ddf1b45af62c/artifacts
+deleted_time: 1753020566511
+end_time: 1753020152846
+entry_point_name: ''
+experiment_id: '118617325717852324'
+lifecycle_stage: deleted
+run_id: d3ffb302fb714b418b96ddf1b45af62c
+run_name: carefree-stoat-415
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1753020152821
+status: 4
+tags: []
+user_id: jupyter

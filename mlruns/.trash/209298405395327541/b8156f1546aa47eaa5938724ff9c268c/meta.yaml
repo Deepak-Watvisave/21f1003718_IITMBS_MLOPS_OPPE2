@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/209298405395327541/b8156f1546aa47eaa5938724ff9c268c/artifacts
+deleted_time: 1753020569427
+end_time: 1751732825363
+entry_point_name: ''
+experiment_id: '209298405395327541'
+lifecycle_stage: deleted
+run_id: b8156f1546aa47eaa5938724ff9c268c
+run_name: unruly-swan-332
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1751732825086
+status: 3
+tags: []
+user_id: jupyter

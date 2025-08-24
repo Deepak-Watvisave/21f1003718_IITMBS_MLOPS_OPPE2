@@ -1,0 +1,77 @@
+2025-07-27 08:42:48,619 DEBUG    root            Loaded Command Group: ['gcloud', 'artifacts']
+2025-07-27 08:42:48,620 DEBUG    root            Loaded Command Group: ['gcloud', 'artifacts', 'repositories']
+2025-07-27 08:42:48,719 DEBUG    root            Loaded Command Group: ['gcloud', 'artifacts', 'repositories', 'list']
+2025-07-27 08:42:48,731 DEBUG    root            Running [gcloud.artifacts.repositories.list] with arguments: [--location: "us-central1"]
+2025-07-27 08:42:48,733 INFO     ___FILE_ONLY___ Listing items under project alert-being-461606-i5, location us-central1.
+
+
+2025-07-27 08:42:48,791 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): artifactregistry.googleapis.com:443
+2025-07-27 08:42:48,846 DEBUG    urllib3.connectionpool https://artifactregistry.googleapis.com:443 "GET /v1/projects/alert-being-461606-i5/locations/us-central1/repositories?alt=json HTTP/11" 200 None
+2025-07-27 08:42:48,848 DEBUG    root            Chosen display Format:    table[title="ARTIFACT_REGISTRY"](
+         name.basename():label=REPOSITORY,
+         format:label=FORMAT,
+         mode.basename(undefined=STANDARD_REPOSITORY):label=MODE,
+         description:label=DESCRIPTION,
+         name.segment(3):label=LOCATION,
+         labels.list():label=LABELS,
+         kmsKeyName.yesno(yes='Customer-managed key', no='Google-managed key'):label=ENCRYPTION,
+         createTime.date(tz=LOCAL),
+         updateTime.date(tz=LOCAL),
+         sizeBytes.size(zero='0',precision=3,units_out=M):label="SIZE (MB)"
+    )
+2025-07-27 08:42:48,850 INFO     root            Display format: "    table[title="ARTIFACT_REGISTRY"](
+         name.basename():label=REPOSITORY,
+         format:label=FORMAT,
+         mode.basename(undefined=STANDARD_REPOSITORY):label=MODE,
+         description:label=DESCRIPTION,
+         name.segment(3):label=LOCATION,
+         labels.list():label=LABELS,
+         kmsKeyName.yesno(yes='Customer-managed key', no='Google-managed key'):label=ENCRYPTION,
+         createTime.date(tz=LOCAL),
+         updateTime.date(tz=LOCAL),
+         sizeBytes.size(zero='0',precision=3,units_out=M):label="SIZE (MB)"
+    )"
+2025-07-27 08:42:48,867 INFO     ___FILE_ONLY___                                                                        ARTIFACT_REGISTRY
+2025-07-27 08:42:48,868 INFO     ___FILE_ONLY___ 
+
+2025-07-27 08:42:48,868 INFO     ___FILE_ONLY___ REPOSITORY
+2025-07-27 08:42:48,868 INFO     ___FILE_ONLY___   
+2025-07-27 08:42:48,868 INFO     ___FILE_ONLY___ FORMAT
+2025-07-27 08:42:48,868 INFO     ___FILE_ONLY___   
+2025-07-27 08:42:48,868 INFO     ___FILE_ONLY___ MODE
+2025-07-27 08:42:48,868 INFO     ___FILE_ONLY___                  
+2025-07-27 08:42:48,868 INFO     ___FILE_ONLY___ DESCRIPTION
+2025-07-27 08:42:48,868 INFO     ___FILE_ONLY___                 
+2025-07-27 08:42:48,869 INFO     ___FILE_ONLY___ LOCATION
+2025-07-27 08:42:48,869 INFO     ___FILE_ONLY___      
+2025-07-27 08:42:48,869 INFO     ___FILE_ONLY___ LABELS
+2025-07-27 08:42:48,869 INFO     ___FILE_ONLY___   
+2025-07-27 08:42:48,869 INFO     ___FILE_ONLY___ ENCRYPTION
+2025-07-27 08:42:48,869 INFO     ___FILE_ONLY___           
+2025-07-27 08:42:48,869 INFO     ___FILE_ONLY___ CREATE_TIME
+2025-07-27 08:42:48,869 INFO     ___FILE_ONLY___           
+2025-07-27 08:42:48,869 INFO     ___FILE_ONLY___ UPDATE_TIME
+2025-07-27 08:42:48,869 INFO     ___FILE_ONLY___           
+2025-07-27 08:42:48,869 INFO     ___FILE_ONLY___ SIZE (MB)
+2025-07-27 08:42:48,869 INFO     ___FILE_ONLY___ 
+
+2025-07-27 08:42:48,870 INFO     ___FILE_ONLY___ my-repo
+2025-07-27 08:42:48,870 INFO     ___FILE_ONLY___      
+2025-07-27 08:42:48,870 INFO     ___FILE_ONLY___ DOCKER
+2025-07-27 08:42:48,870 INFO     ___FILE_ONLY___   
+2025-07-27 08:42:48,870 INFO     ___FILE_ONLY___ STANDARD_REPOSITORY
+2025-07-27 08:42:48,870 INFO     ___FILE_ONLY___   
+2025-07-27 08:42:48,870 INFO     ___FILE_ONLY___ Docker repo for ml models
+2025-07-27 08:42:48,870 INFO     ___FILE_ONLY___   
+2025-07-27 08:42:48,870 INFO     ___FILE_ONLY___ us-central1
+2025-07-27 08:42:48,870 INFO     ___FILE_ONLY___           
+2025-07-27 08:42:48,870 INFO     ___FILE_ONLY___ Google-managed key
+2025-07-27 08:42:48,870 INFO     ___FILE_ONLY___   
+2025-07-27 08:42:48,870 INFO     ___FILE_ONLY___ 2025-07-15T10:51:50
+2025-07-27 08:42:48,870 INFO     ___FILE_ONLY___   
+2025-07-27 08:42:48,871 INFO     ___FILE_ONLY___ 2025-07-15T11:02:07
+2025-07-27 08:42:48,871 INFO     ___FILE_ONLY___   
+2025-07-27 08:42:48,871 INFO     ___FILE_ONLY___ 228.088
+2025-07-27 08:42:48,871 INFO     ___FILE_ONLY___ 
+
+2025-07-27 08:42:48,871 DEBUG    root            SDK update checks are disabled.

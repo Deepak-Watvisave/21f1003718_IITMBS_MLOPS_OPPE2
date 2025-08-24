@@ -1,0 +1,66 @@
+2025-07-27 17:16:18,010 DEBUG    root            Loaded Command Group: ['gcloud', 'container', 'clusters']
+2025-07-27 17:16:18,059 DEBUG    root            Loaded Command Group: ['gcloud', 'container', 'clusters', 'get_credentials']
+2025-07-27 17:16:18,497 DEBUG    root            Running [gcloud.container.clusters.get-credentials] with arguments: [--region: "us-central1", NAME: "demo-log-ml-cluster"]
+2025-07-27 17:16:18,604 INFO     ___FILE_ONLY___ Fetching cluster endpoint and auth data.
+
+2025-07-27 17:16:18,607 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): container.googleapis.com:443
+2025-07-27 17:16:18,651 DEBUG    urllib3.connectionpool https://container.googleapis.com:443 "GET /v1/projects/alert-being-461606-i5/locations/us-central1/clusters/demo-log-ml-cluster?alt=json HTTP/11" 404 None
+2025-07-27 17:16:18,977 DEBUG    urllib3.connectionpool https://container.googleapis.com:443 "GET /v1/projects/alert-being-461606-i5/locations/-/clusters?alt=json HTTP/11" 200 None
+2025-07-27 17:16:18,986 DEBUG    root            (gcloud.container.clusters.get-credentials) ResponseError: code=404, message=Not found: projects/alert-being-461606-i5/locations/us-central1/clusters/demo-log-ml-cluster. This command is authenticated as 844132324253-compute@developer.gserviceaccount.com which is the active account specified by the [core/account] property.
+Could not find [demo-log-ml-cluster] in [us-central1].
+Did you mean [demo-log-ml-cluster] in [us-central1-a]?
+Traceback (most recent call last):
+  File "/usr/bin/../lib/google-cloud-sdk/lib/googlecloudsdk/api_lib/container/api_adapter.py", line 1861, in GetCluster
+    return self.client.projects_locations_clusters.Get(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/bin/../lib/google-cloud-sdk/lib/googlecloudsdk/generated_clients/apis/container/v1/container_v1_client.py", line 628, in Get
+    return self._RunMethod(
+           ^^^^^^^^^^^^^^^^
+  File "/usr/bin/../lib/google-cloud-sdk/lib/third_party/apitools/base/py/base_api.py", line 747, in _RunMethod
+    return self.ProcessHttpResponse(method_config, http_response, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/bin/../lib/google-cloud-sdk/lib/third_party/apitools/base/py/base_api.py", line 753, in ProcessHttpResponse
+    self.__ProcessHttpResponse(method_config, http_response, request))
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/bin/../lib/google-cloud-sdk/lib/third_party/apitools/base/py/base_api.py", line 612, in __ProcessHttpResponse
+    raise exceptions.HttpError.FromResponse(
+apitools.base.py.exceptions.HttpNotFoundError: HttpError accessing <https://container.googleapis.com/v1/projects/alert-being-461606-i5/locations/us-central1/clusters/demo-log-ml-cluster?alt=json>: response: <{'vary': 'Origin, X-Origin, Referer', 'content-type': 'application/json; charset=UTF-8', 'content-encoding': 'gzip', 'date': 'Sun, 27 Jul 2025 17:16:18 GMT', 'server': 'ESF', 'x-xss-protection': '0', 'x-frame-options': 'SAMEORIGIN', 'x-content-type-options': 'nosniff', 'transfer-encoding': 'chunked', 'status': 404}>, content <{
+  "error": {
+    "code": 404,
+    "message": "Not found: projects/alert-being-461606-i5/locations/us-central1/clusters/demo-log-ml-cluster.",
+    "status": "NOT_FOUND",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.RequestInfo",
+        "requestId": "0xd9db20c418fcf0b7"
+      }
+    ]
+  }
+}
+>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/bin/../lib/google-cloud-sdk/lib/googlecloudsdk/calliope/cli.py", line 981, in Execute
+    resources = calliope_command.Run(cli=self, args=args)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/bin/../lib/google-cloud-sdk/lib/googlecloudsdk/calliope/backend.py", line 934, in Run
+    resources = command_instance.Run(args)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/bin/../lib/google-cloud-sdk/lib/surface/container/clusters/get_credentials.py", line 120, in Run
+    cluster, cluster_ref = _BaseRun(args, self.context)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/bin/../lib/google-cloud-sdk/lib/surface/container/clusters/get_credentials.py", line 41, in _BaseRun
+    cluster = adapter.GetCluster(cluster_ref)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/bin/../lib/google-cloud-sdk/lib/googlecloudsdk/api_lib/container/api_adapter.py", line 1868, in GetCluster
+    self.CheckClusterOtherZones(cluster_ref, api_error)
+  File "/usr/bin/../lib/google-cloud-sdk/lib/googlecloudsdk/api_lib/container/api_adapter.py", line 1957, in CheckClusterOtherZones
+    raise util.Error(
+googlecloudsdk.api_lib.container.util.Error: ResponseError: code=404, message=Not found: projects/alert-being-461606-i5/locations/us-central1/clusters/demo-log-ml-cluster. This command is authenticated as 844132324253-compute@developer.gserviceaccount.com which is the active account specified by the [core/account] property.
+Could not find [demo-log-ml-cluster] in [us-central1].
+Did you mean [demo-log-ml-cluster] in [us-central1-a]?
+2025-07-27 17:16:19,142 ERROR    root            (gcloud.container.clusters.get-credentials) ResponseError: code=404, message=Not found: projects/alert-being-461606-i5/locations/us-central1/clusters/demo-log-ml-cluster. This command is authenticated as 844132324253-compute@developer.gserviceaccount.com which is the active account specified by the [core/account] property.
+Could not find [demo-log-ml-cluster] in [us-central1].
+Did you mean [demo-log-ml-cluster] in [us-central1-a]?

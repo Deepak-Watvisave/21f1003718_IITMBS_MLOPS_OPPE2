@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/118617325717852324/aa7c2769ead0467599a9eedea0898ecf/artifacts
+deleted_time: 1753020566511
+end_time: 1753020128571
+entry_point_name: ''
+experiment_id: '118617325717852324'
+lifecycle_stage: deleted
+run_id: aa7c2769ead0467599a9eedea0898ecf
+run_name: adventurous-foal-632
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1753020128543
+status: 4
+tags: []
+user_id: jupyter

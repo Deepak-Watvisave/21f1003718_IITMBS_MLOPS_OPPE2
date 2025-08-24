@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/789121704992182128/18fa7a64a1104d279e31fdaa3c5024d3/artifacts
+end_time: 1753021626680
+entry_point_name: ''
+experiment_id: '789121704992182128'
+lifecycle_stage: active
+run_id: 18fa7a64a1104d279e31fdaa3c5024d3
+run_name: blushing-crow-310
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1753021614736
+status: 4
+tags: []
+user_id: jupyter

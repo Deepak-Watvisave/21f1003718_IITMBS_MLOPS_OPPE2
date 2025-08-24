@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/209298405395327541/406b047c787f4ebebbc554680d129f6d/artifacts
+deleted_time: 1751732853789
+end_time: 1751732705424
+entry_point_name: ''
+experiment_id: '209298405395327541'
+lifecycle_stage: deleted
+run_id: 406b047c787f4ebebbc554680d129f6d
+run_name: crawling-grouse-285
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1751732705177
+status: 4
+tags: []
+user_id: jupyter

@@ -1,0 +1,28 @@
+2025-07-27 18:11:26,915 DEBUG    root            Loaded Command Group: ['gcloud', 'config']
+2025-07-27 18:11:26,918 DEBUG    root            Loaded Command Group: ['gcloud', 'config', 'config_helper']
+2025-07-27 18:11:26,920 DEBUG    root            Running [gcloud.config.config-helper] with arguments: [--format: "json"]
+2025-07-27 18:11:26,940 DEBUG    root            Chosen display Format:default json
+2025-07-27 18:11:26,940 INFO     root            Display format: "default json"
+2025-07-27 18:11:26,960 INFO     ___FILE_ONLY___ {
+  "configuration": {
+    "active_configuration": "default",
+    "properties": {
+      "core": {
+        "account": "844132324253-compute@developer.gserviceaccount.com",
+        "disable_usage_reporting": "True",
+        "project": "alert-being-461606-i5"
+      }
+    }
+  },
+  "credential": {
+    "access_token": "ya29.c.c0ASRK0GZC_xyd1vNubHAAQmLJCXF09pJYRVnGu6AdqmddPxXQy5GAIKdBDC1D7Mu6HJa5ape-sCVAYdxyg09cayCgy3-6MmphWpEvaHx94EbIDS0sT0318isvFXHszd2O_WnRM3bBIqnz_qYdaKnlK6yMlnq_by2lyVwiu85CM1Dm5t58aQT3PbXxTSQlJ5D0h-nAFf_2alfX4LiV0h5FFGRXHfPrjZpi09ecRdba9uOl__lxYv11F-1e27_5h2J3zvpJR1FZ71ocJpZaSzSV2SloBFnLgO1HOF0kqEt5gOxhRtagtO6htULBd3dGtSogb8HVoNxPiVK1YjJUDPbI6GvZuPVv4iTe2WbTBhhSDJD7Z9_XQ2LOcH4HH4gq1e-jGZUlMppU296n0ZPFiUiMdBsH416KFdBZ1cd3tpfvfJyqO9rtJ5OSe543Rf6-7Mwshqm1yxOcs6v-8j91YBa1JaigqcWg5apByOBMfBlbF_sR7Brazm2Fwv3db8VXqJS3w2son1w-OvIQk6Yzt_w7ecxBZkwURygq2udbZ4JmMJxzb9m4s5wYdy8F1t-RoyhnIxSUUJQje8_lzntZVIyJo8jtO7cRfb4Jep3tc--ahv6pybqQ8W0qMn6FFnOnMFUzoR6x1liWwZhXfaRwQd0Z3Ue1yqng_F8_9hMW0XJi1ntR1rF4Zg3jS3kvybdu7F75YIMdhe8RZR8WgVvpj1aaX1y0ojVgIQyUnoz0wZ_c_7bmX7FBun9RkStWp26esFYjYdueq4kgh-eI6J1yawxMgIr_syZzJX-BO38MmnuYbwvlr8Zzj_e_zZlIdOgM6Jmvdtjt0s0_9kf8k6W9JnV5dVBXn0sjRomcf6ucxOb_2oi579sp2FcVUS7ugjoOJeOcq8nv8ykgYgei-9jpjsuXft5_fvobt1yuynVsisoxnWr834py65vI2u55YpQonXbuaB8WwSYW0kjcQ9yXOIpfWoeOgr_W8Vtr8bat_jkYwUM1O-5tSpe0o-e",
+    "id_token": "eyJhbGciOiJSUzI1NiIsImtpZCI6ImI1MDljNTEzODc2OGY3Y2YyZTgyN2UwNGIyN2U3ZTRjYmM3YmI5MTkiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOiIzMjU1NTk0MDU1OS5hcHBzLmdvb2dsZXVzZXJjb250ZW50LmNvbSIsImF6cCI6IjExMDA4ODUxMzQzNTk2ODM1MjM1NiIsImV4cCI6MTc1MzY0MjY4NSwiaWF0IjoxNzUzNjM5MDg1LCJpc3MiOiJodHRwczovL2FjY291bnRzLmdvb2dsZS5jb20iLCJzdWIiOiIxMTAwODg1MTM0MzU5NjgzNTIzNTYifQ.YbY_bLQLB2DYvRYp6AGYs-8JrKCbv5Sb6ZG4ukvnfdAwB_c2FqWDsQ6PJZgEbmbku_BH8XOutjT1Ax4Wkl_5t-4VL64JJldbk2HEvAnTgQRlGpWtJLeV07P1twmMGcNOaAPYMYxKdQVpT5mj06shdqH3F4lY_7lxbEKHkddZ7lUOURYZ2B132aEWYeSDd8owHq3MYi2iVI4q7XVp_H37NzgenfGmjF3-ePXpXNz22T9SY1MK1x1BAwT9lxLi8Iv-IxcWfQpJSiDt7nNx4dbwrNohkIP1auOz80alUJbrfY2Ncm_5xgYD2EkwtAbkd_jJ5lPkCBTmG-KTUyL774_tBA",
+    "token_expiry": "2025-07-27T18:57:50Z"
+  },
+  "sentinels": {
+    "config_sentinel": "/home/deepak_watvisave_cumminscollege_/.config/gcloud/config_sentinel"
+  }
+}
+2025-07-27 18:11:26,961 INFO     ___FILE_ONLY___ 
+
+2025-07-27 18:11:26,961 DEBUG    root            SDK update checks are disabled.

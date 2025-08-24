@@ -1,0 +1,13 @@
+2025-07-27 07:07:12,253 DEBUG    root            Loaded Command Group: ['gcloud', 'container', 'clusters']
+2025-07-27 07:07:12,280 DEBUG    root            Loaded Command Group: ['gcloud', 'container', 'clusters', 'get_credentials']
+2025-07-27 07:07:12,637 DEBUG    root            Running [gcloud.container.clusters.get-credentials] with arguments: [--project: "alert-being-461606-i5", --region: "us-central1", NAME: "autopilot-cluster-1"]
+2025-07-27 07:07:12,744 INFO     ___FILE_ONLY___ Fetching cluster endpoint and auth data.
+
+2025-07-27 07:07:12,747 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): container.googleapis.com:443
+2025-07-27 07:07:12,801 DEBUG    urllib3.connectionpool https://container.googleapis.com:443 "GET /v1/projects/alert-being-461606-i5/locations/us-central1/clusters/autopilot-cluster-1?alt=json HTTP/11" 200 None
+2025-07-27 07:07:12,847 DEBUG    root            Saved kubeconfig to /home/deepak_watvisave_cumminscollege_/.kube/config
+2025-07-27 07:07:12,848 INFO     ___FILE_ONLY___ kubeconfig entry generated for autopilot-cluster-1.
+
+2025-07-27 07:07:12,848 DEBUG    root            Chosen display Format:default
+2025-07-27 07:07:12,849 INFO     root            Display format: "default"
+2025-07-27 07:07:12,850 DEBUG    root            SDK update checks are disabled.

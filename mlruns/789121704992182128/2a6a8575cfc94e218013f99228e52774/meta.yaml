@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/789121704992182128/2a6a8575cfc94e218013f99228e52774/artifacts
+end_time: 1753020642197
+entry_point_name: ''
+experiment_id: '789121704992182128'
+lifecycle_stage: active
+run_id: 2a6a8575cfc94e218013f99228e52774
+run_name: learned-lark-569
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1753020635223
+status: 3
+tags: []
+user_id: jupyter

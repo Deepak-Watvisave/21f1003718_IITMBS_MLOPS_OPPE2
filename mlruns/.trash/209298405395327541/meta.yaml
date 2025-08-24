@@ -1,0 +1,7 @@
+artifact_location: mlflow-artifacts:/209298405395327541
+creation_time: 1751732637384
+experiment_id: '209298405395327541'
+last_update_time: 1753020569427
+lifecycle_stage: deleted
+name: mlflow-sklearn-quickstart
+tags: {}

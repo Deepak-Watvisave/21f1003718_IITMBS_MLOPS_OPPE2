@@ -1,0 +1,18 @@
+2025-07-27 08:41:32,260 DEBUG    root            Loaded Command Group: ['gcloud', 'container', 'clusters']
+2025-07-27 08:41:32,262 DEBUG    root            Loaded Command Group: ['gcloud', 'container', 'clusters', 'get_credentials']
+2025-07-27 08:41:32,313 DEBUG    google.auth.transport.requests Making request: GET http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/844132324253-compute@developer.gserviceaccount.com/?recursive=true
+2025-07-27 08:41:32,316 DEBUG    urllib3.connectionpool Starting new HTTP connection (1): metadata.google.internal:80
+2025-07-27 08:41:32,319 DEBUG    urllib3.connectionpool http://metadata.google.internal:80 "GET /computeMetadata/v1/instance/service-accounts/844132324253-compute@developer.gserviceaccount.com/?recursive=true HTTP/11" 200 154
+2025-07-27 08:41:32,320 DEBUG    google.auth.transport.requests Making request: GET http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/844132324253-compute@developer.gserviceaccount.com/token
+2025-07-27 08:41:32,322 DEBUG    urllib3.connectionpool http://metadata.google.internal:80 "GET /computeMetadata/v1/instance/service-accounts/844132324253-compute@developer.gserviceaccount.com/token HTTP/11" 200 868
+2025-07-27 08:41:32,372 DEBUG    root            Running [gcloud.container.clusters.get-credentials] with arguments: [--project: "alert-being-461606-i5", --region: "us-central1", NAME: "iris-api"]
+2025-07-27 08:41:32,392 INFO     ___FILE_ONLY___ Fetching cluster endpoint and auth data.
+
+2025-07-27 08:41:32,394 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): container.googleapis.com:443
+2025-07-27 08:41:32,451 DEBUG    urllib3.connectionpool https://container.googleapis.com:443 "GET /v1/projects/alert-being-461606-i5/locations/us-central1/clusters/iris-api?alt=json HTTP/11" 200 None
+2025-07-27 08:41:32,497 DEBUG    root            Saved kubeconfig to /home/deepak_watvisave_cumminscollege_/.kube/config
+2025-07-27 08:41:32,498 INFO     ___FILE_ONLY___ kubeconfig entry generated for iris-api.
+
+2025-07-27 08:41:32,498 DEBUG    root            Chosen display Format:default
+2025-07-27 08:41:32,499 INFO     root            Display format: "default"
+2025-07-27 08:41:32,499 DEBUG    root            SDK update checks are disabled.

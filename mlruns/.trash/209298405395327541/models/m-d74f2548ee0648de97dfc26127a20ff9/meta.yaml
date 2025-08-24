@@ -1,0 +1,10 @@
+artifact_location: mlflow-artifacts:/209298405395327541/models/m-d74f2548ee0648de97dfc26127a20ff9/artifacts
+creation_timestamp: 1751732672804
+experiment_id: '209298405395327541'
+last_updated_timestamp: 1751732682759
+model_id: m-d74f2548ee0648de97dfc26127a20ff9
+model_type: ''
+name: elasticnet
+source_run_id: 89e9474b7b7548d6a658e2a55f1d422f
+status: 2
+status_message: null
